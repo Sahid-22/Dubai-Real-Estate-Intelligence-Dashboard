@@ -46,7 +46,7 @@ Grouping by decade reduces noise and improves long-term trend analysis.
 ---
 
 ## 📊 Dashboard Preview
-![Dashboard Screenshot](images/dashboard_screenshot.png)
+![Dashboard Screenshot](Images/dashboard_screenshot.png.png)
 
 ---
 
